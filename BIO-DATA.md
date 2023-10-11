@@ -5,15 +5,15 @@
 
 2. Name-
 
-2. Address-
+3. Address-
 
-3. Email-
+4. Email-
 
-4. Interests- 
+5. Interests- 
 
-5. Special Skills-
+6. Special Skills-
 
 
-6. Github-
+7. Github-
 
-7.LinkedIn-
+8. LinkedIn-
