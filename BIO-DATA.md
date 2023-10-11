@@ -3,6 +3,8 @@
 
 1. Image- 
 
+2. Name-
+
 2. Address-
 
 3. Email-
