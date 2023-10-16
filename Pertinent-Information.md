@@ -67,3 +67,19 @@ Team X | Functions from User Perspective | Functions from Designer perspective/
 </body>
 </html>
 
+
+
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+  | Activity 4 - Selection of means for each concepts
+-- | --
+Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4
+Materials required | Cardboard | aluminium foil | can | sheets
+Motors used | Dual shaft motor | DC motor | Speed controller | Stepper motor
+User input | joystick | power button | battery shell | wires
+
+<!--EndFragment-->
+</body>
+</html>
