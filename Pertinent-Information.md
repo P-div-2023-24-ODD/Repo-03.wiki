@@ -83,3 +83,28 @@ User input | joystick | power button | battery shell | wires
 <!--EndFragment-->
 </body>
 </html>
+
+
+
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+Activity 2 - Function Tree (Paste Image Below)
+--
+  |   |   | Gaming bot |   |   |  
+  | Materials required: |   | Motors used: | User input: |   |  
+  |   |   |   |   |   |  
+  | 1) Cardboard |   | 1)Dual shaft motor | 1)joystick |   |  
+  | 2)Aluminium foil |   | 2)Dc motor | 2)power button |   |  
+  | 3)Can |   | 3)Speed controller | 3)battery shell |   |  
+  | 4)Paper sheets |   | 4)Stepper motor | 4)wires |   |  
+  |   |   |   |   |   |  
+  |   |   |   |   |   |  
+  |   |   |   |   |   |  
+  |   |   |   |   |   |  
+  |   |   |
+
+<!--EndFragment-->
+</body>
+</html>
