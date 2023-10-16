@@ -41,3 +41,29 @@ We need a gaming bot machine, the price of the machine should be around 2000 and
 <!--EndFragment-->
 </body>
 </html>
+
+
+
+
+
+<html>
+<body>
+
+Activity 1 |  
+-- | --
+Team X | Functions from User Perspective | Functions from Designer perspective/
+1 | Customise | Gameplay Assisstance/
+2 | Good Visual | Tutorials/
+3 | Multiplayer | Scoreboards/
+4 | Friend Finder | Player Progress and Performance/
+5 |   | Sound Design/
+6 |   | Visual Design/
+7 |   | Assset Mangement/
+8 |   | Anti Cheating Mangement/
+9 |   | Data Analyst/
+10 |   | Player Feedback/
+
+<!--EndFragment-->
+</body>
+</html>
+
