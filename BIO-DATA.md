@@ -4,7 +4,7 @@
 |2. Name-|SUJAY B K|SHASHANK M H|ARCHANA K|RANGANATH I J|MOKSHAGNA D|
 |3. Address-|KLE TECHNOLOGICAL UNIVERSITY|KLE TECHNOLOGICAL UNIVERSITY|KLE TECHNOLOGICAL UNIVERSITY|KLE TECHNOLOGICAL UNIVERSITY|KLE TECHNOLOGICAL UNIVERSITY||
 |4. Email-|01fe23bcs056@kletech.ac.in|01fe23bcs054@kletech.ac.in|01fe23bcs258@kletech.ac.in|01fe23bee078@kletech.ac.in|01fe23bcs078@kletech.ac.in
-|5. Interests-|Tennis Table|Cricket|Throwball|Cricket|Playing Football And Hockey| 
+|5. Interests-|Tennis Table|Cricket|Throwball|Cricket|Watching Movies And Playing Football| 
 |6. Special Skills-| Video Editing|-|-|-|-|
 |7. Github-|Sujaybk11|Shashankhandral|Archana022|Ranganath15082005|Mokshagnad674|
 |8. LinkedIn-|Sujaybk11|Shashank Handral|Archana K|-    |Mokshagna D|    
