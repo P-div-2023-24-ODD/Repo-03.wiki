@@ -114,3 +114,21 @@ Activity 2 - Function Tree (Paste Image Below)
 Activity 2 - Function Tree (Paste Image Below)						
 
 
+
+
+<html>
+<body>
+|--|--|
+Task 1- Assign weights to the objectives
+-- 
+  | Objectives | Weights |  
+  | Safety | 9 |  
+  | Ease of use | 6 |  
+  | Portability | 5 |  
+  | Use of standard parts | 4 |  
+  | Cost | 2 |  
+
+<!--EndFragment-->
+</body>
+</html>
+
