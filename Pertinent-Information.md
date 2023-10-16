@@ -24,3 +24,20 @@
 <!--EndFragment-->
 </body>
 </html>
+
+
+
+<html>
+<body>
+
+Problem Definition
+--
+We need a gaming bot machine, the price of the machine should be around 2000 and the machine should work as manually and the machine should be in a fixed place and the weight of the machine should be around 3 kg, the machine should be user friendly and we need an controller to control the game and we prefer that the machine should have battery supply which can be rechargable and the machine should have  the time limit for each level and we prefer a background classical tunes while playing the game.the preffered materials to make the machine are cardboard,aluminium foil & much more. there'll be two attempts given for each level.
+
+
+
+
+
+<!--EndFragment-->
+</body>
+</html>
